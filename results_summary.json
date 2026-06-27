@@ -1,0 +1,17 @@
+{
+  "dataset": "ULB Credit Card Fraud (284,807 transactions)",
+  "fraud_rate": "0.1727%",
+  "fraud_count": 492,
+  "model": "XGBoost",
+  "lr_auprc": 0.7491,
+  "xgb_auprc": 0.8,
+  "optimal_threshold": 0.05,
+  "precision_at_opt": 0.5398,
+  "recall_at_opt": 0.8133,
+  "f1_at_opt": 0.6489,
+  "net_savings_test": 5178.93,
+  "rule_based_savings": -20228.74,
+  "improvement_over_rule": 25407.67,
+  "test_size": 56962,
+  "avg_fraud_amount": 122.21
+}

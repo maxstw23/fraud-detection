@@ -1,0 +1,14 @@
+# Data (download from source — see README)
+creditcard.csv
+creditcardfraud.zip
+*.csv
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Plots / scratch
+*.png
